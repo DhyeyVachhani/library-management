@@ -40,19 +40,16 @@ The application processes commands from a text file. Each line in the file shoul
 | `display_library_status` | No arguments | Shows overall library status. |
 
 ### Execution via CLI
-
+/
 To run the application with a sample input file (e.g., `sample_input.txt`):
 
 ```bash
-mvn spring-boot:run -Dspring-boot.run.arguments="sample_input.txt" -Dspring.main.banner-mode=off
+mvn spring-boot:run -Dspring-boot.run.arguments="sample_input.txt"
 ```
-
-> [!TIP]
-> Setting `-Dspring.main.banner-mode=off` helps in getting a cleaner output focus mainly on the library logic logs.
 
 ## Testing
 
-The project includes both unit and integration tests. To run all tests:
+The project includes unit tests. To run all tests:
 
 ```bash
 mvn test
@@ -60,7 +57,7 @@ mvn test
 
 ### Verification Script
 
-You can also use the professional verification script provided:
+You can also run the verification script provided to validate the sample input file:
 
 ```bash
 chmod +x verify_output.sh
