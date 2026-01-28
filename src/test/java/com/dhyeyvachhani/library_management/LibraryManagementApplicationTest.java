@@ -1,7 +1,6 @@
 package com.dhyeyvachhani.library_management;
 
 import com.dhyeyvachhani.library_management.command.CommandProcessor;
-import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;
@@ -22,7 +21,7 @@ class LibraryManagementApplicationTest {
 
     @Test
     void testRun_WithArguments() throws Exception {
-        String[] args = {"test_file.txt"};
+        String[] args = { "test_file.txt" };
 
         application.run(args);
 
@@ -31,7 +30,7 @@ class LibraryManagementApplicationTest {
 
     @Test
     void testRun_WithMultipleArguments() throws Exception {
-        String[] args = {"test_file.txt", "extra_arg"};
+        String[] args = { "test_file.txt", "extra_arg" };
 
         application.run(args);
 
@@ -49,7 +48,7 @@ class LibraryManagementApplicationTest {
 
     @Test
     void testRun_WithEmptyString() throws Exception {
-        String[] args = {""};
+        String[] args = { "" };
 
         application.run(args);
 
@@ -70,7 +69,7 @@ class LibraryManagementApplicationTest {
 
     @Test
     void testRun_CommandProcessorThrowsException() throws Exception {
-        String[] args = {"test_file.txt"};
+        String[] args = { "test_file.txt" };
         doThrow(new RuntimeException("File not found")).when(commandProcessor).processCommands("test_file.txt");
 
         try {
