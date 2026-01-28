@@ -1,0 +1,12 @@
+package com.dhyeyvachhani.library_management.exception;
+
+public class ResourceNotFoundException extends RuntimeException {
+
+    public ResourceNotFoundException(String message) {
+        super(message);
+    }
+
+    public ResourceNotFoundException(String resourceType, Long id) {
+        super(String.format("%s ID %d not found", resourceType, id));
+    }
+}
