@@ -21,7 +21,7 @@ A robust, CLI-based Library Management System built with Spring Boot. This appli
 ## Prerequisites
 
 - **Java 25** or higher installed.
-- **Maven** installed (or use the provided `./mvnw` wrapper).
+- **Maven** installed.
 
 ## Running the Application
 
